@@ -1,0 +1,49 @@
+/* === Left Sidebar Customization === */
+
+/* Make sidebar background blue */
+#nav-sidebar {
+    background-color: #002d5a; /* Deep Blue */
+}
+
+/* Sidebar links (like Users, Groups) */
+#nav-sidebar .model-group a {
+    color: #ffffff;           /* White text */
+    text-decoration: none;
+    background: none !important; /* Keep original background */
+}
+
+#nav-sidebar .model-group a:hover {
+    color: #66b2ff;           /* Hover: Light blue */
+}
+
+/* + Add links */
+#nav-sidebar .addlink {
+    color: #3399ff;
+}
+#nav-sidebar .addlink:after {
+    color: #3399ff;
+}
+
+/* === Filter Sidebar Customization === */
+
+/* Change background of right-hand filter box */
+#changelist-filter {
+    background-color: #002d5a;
+}
+
+/* Keep filter title styling */
+#changelist-filter h2 {
+    background: none;
+    color: inherit;
+    font-weight: inherit;
+}
+
+/* === Username Link (Green → Blue) === */
+td.field-username a {
+    color: #3399ff !important;
+    font-weight: 500;
+}
+td.field-username a:hover {
+    color: #66b2ff !important;
+    text-decoration: underline;
+}
